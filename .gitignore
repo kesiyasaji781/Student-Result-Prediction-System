@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+.env
+
+# Generated files
+*.pdf
+
+# IDEs
+.vscode/
+.idea/
+.agents/
+skills-lock.json
